@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yogev Kuperman | Motion Design & AI Art</title>
+    <meta name="description" content="Yogev Kuperman - Motion Designer & AI Artist. Creating visual stories through motion design and artificial intelligence art.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">YK</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">אודות</a></li>
+                <li><a href="#projects">עבודות</a></li>
+                <li><a href="#contact">צור קשר</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-greeting fade-up">שלום, אני</p>
+            <h1 class="hero-name fade-up delay-1">Yogev Kuperman</h1>
+            <h2 class="hero-title fade-up delay-2">Motion Designer & AI Artist</h2>
+            <p class="hero-description fade-up delay-3">יוצר סיפורים ויזואליים דרך עיצוב תנועה ואמנות בינה מלאכותית</p>
+            <div class="hero-cta fade-up delay-4">
+                <a href="#projects" class="btn btn-primary">צפה בעבודות</a>
+                <a href="#contact" class="btn btn-secondary">צור קשר</a>
+            </div>
+        </div>
+        <div class="scroll-indicator fade-up delay-5">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">אודות</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>
+                        אני יוגב קופרמן, מעצב מושן ואמן AI עם תשוקה ליצירת חוויות ויזואליות ייחודיות.
+                        אני משלב בין עיצוב תנועה מסורתי לכלי בינה מלאכותית מתקדמים כדי ליצור עבודות
+                        שמטשטשות את הגבול בין דמיון למציאות.
+                    </p>
+                    <p>
+                        עם ניסיון בעיצוב מושן, אנימציה ויצירת אמנות באמצעות AI,
+                        אני מביא גישה חדשנית לכל פרויקט. אני מאמין שהשילוב בין יצירתיות אנושית
+                        לטכנולוגיה מתקדמת הוא העתיד של העיצוב.
+                    </p>
+                </div>
+                <div class="about-skills reveal delay-1">
+                    <h3>התמחויות</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                </svg>
+                            </div>
+                            <span>Motion Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                    <line x1="12" y1="22.08" x2="12" y2="12"/>
+                                </svg>
+                            </div>
+                            <span>AI Art</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polygon points="23 7 16 12 23 17 23 7"/>
+                                    <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                                </svg>
+                            </div>
+                            <span>Video Editing</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                                    <path d="M2 12h20"/>
+                                </svg>
+                            </div>
+                            <span>3D Animation</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                    <path d="M2 2l7.586 7.586"/>
+                                    <circle cx="11" cy="11" r="2"/>
+                                </svg>
+                            </div>
+                            <span>Visual Effects</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                    <circle cx="8.5" cy="8.5" r="1.5"/>
+                                    <polyline points="21 15 16 10 5 21"/>
+                                </svg>
+                            </div>
+                            <span>Creative Direction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">עבודות נבחרות</h2>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="--hue: 250;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <polygon points="23 7 16 12 23 17 23 7"/>
+                                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-view">צפה בפרויקט</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Motion Reel 2025</h3>
+                        <p>אוסף עבודות מושן דיזיין נבחרות מהשנה האחרונה</p>
+                        <div class="project-tags">
+                            <span>Motion Design</span>
+                            <span>After Effects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal delay-1">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="--hue: 180;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-view">צפה בפרויקט</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI Dreamscapes</h3>
+                        <p>סדרת יצירות אמנות שנוצרו באמצעות כלי AI מתקדמים</p>
+                        <div class="project-tags">
+                            <span>AI Art</span>
+                            <span>Midjourney</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal delay-2">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="--hue: 320;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                                <path d="M2 12h20"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-view">צפה בפרויקט</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Digital Worlds</h3>
+                        <p>עולמות דיגיטליים תלת-ממדיים שנבנו משילוב טכנולוגיות</p>
+                        <div class="project-tags">
+                            <span>3D</span>
+                            <span>AI Generated</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal delay-3">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="--hue: 30;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                                <path d="M2 2l7.586 7.586"/>
+                                <circle cx="11" cy="11" r="2"/>
+                            </svg>
+                        </div>
+                        <div class="project-overlay">
+                            <span class="project-view">צפה בפרויקט</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Brand Animations</h3>
+                        <p>אנימציות מותגיות עבור חברות וסטארטאפים</p>
+                        <div class="project-tags">
+                            <span>Branding</span>
+                            <span>Animation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">צור קשר</h2>
+            <div class="contact-content reveal">
+                <p class="contact-text">
+                    מעוניינים לעבוד ביחד? אשמח לשמוע על הפרויקט שלכם.
+                </p>
+                <a href="mailto:hello@yogevkuperman.com" class="contact-email">hello@yogevkuperman.com</a>
+                <div class="contact-social">
+                    <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Behance" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Vimeo" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polygon points="23 7 16 12 23 17 23 7"/>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Yogev Kuperman. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
